@@ -41,7 +41,7 @@ jobs:
 
       - uses: actions/setup-node@v7.2.0
         with:
-          node-version: '26.14.0'
+          node-version: '26.15.0'
 
       - name: Install dependencies
         run: npm install semantic-release
@@ -73,7 +73,7 @@ jobs:
       - name: Import GPG key
         if: ${{ inputs.sign == true }}
         id: import-config-gpg
-        uses: crazy-max/ghaction-import-gpg@v7.0.0
+        uses: crazy-max/ghaction-import-gpg@v7.1.0
         with:
           gpg_private_key: ${{ secrets.RELEASE_PRIVATE_PGP }}
           passphrase: ${{ secrets.GPG_PASSPHRASE }}
